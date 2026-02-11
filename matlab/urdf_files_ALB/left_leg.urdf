@@ -1,0 +1,120 @@
+<?xml version="1.0" ?>
+
+<robot name="left_leg">
+
+<link name="world"/>
+
+<link name="LeftHip">
+	<visual>
+		<origin rpy="0 0 0" xyz="0 0 0"/>
+		<geometry>
+			<cylinder length="0.1" radius="0.05"/>
+		</geometry>
+	</visual>
+	<inertial>
+		<origin xyz="-0.020995 -0.254177 0.000131" rpy="0 0 0"/>
+		<mass value="6.516460"/>
+		<inertia ixx="0.063471"  ixy="0.000000"  ixz="0.000000" iyy="0.016502" iyz="0.000000" izz="0.063471" />
+	</inertial>
+</link>
+<link name="LeftHip_1"/>
+<link name="LeftHip_2"/>
+
+<link name="LeftKnee">
+	<visual>
+		<origin rpy="0 0 0" xyz="0 0 0"/>
+		<geometry>
+			<cylinder length="0.1" radius="0.05"/>
+		</geometry>
+	</visual>
+	<inertial>
+		<origin xyz="0.073000 0.306734 -0.000044" rpy="0 0 0"/>
+		<mass value="2.659015"/>
+		<inertia ixx="0.005078"  ixy="0.000000"  ixz="0.000000" iyy="0.001269" iyz="0.000000" izz="0.005078" />
+	</inertial>
+</link>
+<link name="LeftKnee_1"/>
+<link name="LeftKnee_2"/>
+
+<link name="LeftAnkle">
+	<visual>
+		<origin rpy="0 0 0" xyz="0 0 0"/>
+		<geometry>
+			<cylinder length="0.1" radius="0.05"/>
+		</geometry>
+	</visual>
+	<inertial>
+		<origin xyz="0.073000 0.496024 0.093051" rpy="0 0 0"/>
+		<mass value="0.795832"/>
+		<inertia ixx="0.005078"  ixy="0.000000"  ixz="0.000000" iyy="0.005078" iyz="0.000000" izz="0.001269" />
+	</inertial>
+</link>
+<link name="LeftAnkle_1"/>
+<link name="LeftAnkle_2"/>
+
+
+
+<joint name="joint0" type="continuous">
+	<parent link="world"/>
+	<child link="LeftAnkle"/>
+	<origin xyz="0.000 0.000 0.000" rpy="0 0 0"/>
+	<axis xyz="0 0 1"/> 
+</joint>
+
+<joint name="LeftHip_2_J" type="continuous">
+	<parent link="LeftHip_2"/>
+	<child link="LeftHip_1"/>
+	<origin xyz="0.000 0.000 0.000" rpy="0 0 0"/>
+	<axis xyz="-1 0 0"/> 
+</joint>
+
+<joint name="LeftHip_J" type="continuous">
+	<parent link="LeftHip"/>
+	<child link="LeftHip_2"/>
+	<origin xyz="0.000 0.000 0.000" rpy="0 0 0"/>
+	<axis xyz="0 -1 0"/> 
+</joint>
+
+<joint name="LeftKnee_1_J" type="continuous">
+	<parent link="LeftKnee_1"/>
+	<child link="LeftHip"/>
+	<origin xyz="-0.000 0.463 -0.000" rpy="0 0 0"/>
+	<axis xyz="0 0 -1"/> 
+</joint>
+
+<joint name="LeftKnee_2_J" type="continuous">
+	<parent link="LeftKnee_2"/>
+	<child link="LeftKnee_1"/>
+	<origin xyz="0.000 0.000 0.000" rpy="0 0 0"/>
+	<axis xyz="-1 0 0"/> 
+</joint>
+
+<joint name="LeftKnee_J" type="continuous">
+	<parent link="LeftKnee"/>
+	<child link="LeftKnee_2"/>
+	<origin xyz="0.000 0.000 0.000" rpy="0 0 0"/>
+	<axis xyz="0 -1 0"/> 
+</joint>
+
+<joint name="LeftAnkle_1_J" type="continuous">
+	<parent link="LeftAnkle_1"/>
+	<child link="LeftKnee"/>
+	<origin xyz="-0.000 0.396 -0.002" rpy="0 0 0"/>
+	<axis xyz="0 0 -1"/> 
+</joint>
+
+<joint name="LeftAnkle_2_J" type="continuous">
+	<parent link="LeftAnkle_2"/>
+	<child link="LeftAnkle_1"/>
+	<origin xyz="0.000 0.000 0.000" rpy="0 0 0"/>
+	<axis xyz="-1 0 0"/> 
+</joint>
+
+<joint name="LeftAnkle_J" type="continuous">
+	<parent link="LeftAnkle"/>
+	<child link="LeftAnkle_2"/>
+	<origin xyz="0.000 0.000 0.000" rpy="0 0 0"/>
+	<axis xyz="0 -1 0"/> 
+</joint>
+
+</robot> 

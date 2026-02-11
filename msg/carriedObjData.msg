@@ -1,0 +1,4 @@
+string name
+uint16 left_hand_grip
+uint16 right_hand_grip
+time message_time

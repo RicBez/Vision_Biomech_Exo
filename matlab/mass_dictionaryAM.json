@@ -1,0 +1,2908 @@
+{
+	"item": {
+		"A1 CA BB": {
+			"mass":1.6,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A1 CA MM": {
+			"mass":3.2,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A1 CA A0": {
+			"mass":4.8,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A1 CA A1": {
+			"mass":6.4,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A1 CA A2": {
+			"mass":12.8,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A1 RS BB": {
+			"mass":2.11,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A1 RS MM": {
+			"mass":4.22,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A1 RS A0": {
+			"mass":6.33,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A1 RS A1": {
+			"mass":8.44,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A1 RS A2": {
+			"mass":16.88,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A1 VE BB": {
+			"mass":2.91,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A1 VE MM": {
+			"mass":5.82,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A1 VE A0": {
+			"mass":8.72,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A1 VE A1": {
+			"mass":11.64,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A1 VE A2": {
+			"mass":23.28,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A2 CA BB": {
+			"mass":1.55,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A2 CA MM": {
+			"mass":3.1,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A2 CA A0": {
+			"mass":4.6,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A2 CA A1": {
+			"mass":6.2,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A2 CA A2": {
+			"mass":12.4,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A2 RS BB": {
+			"mass":1.57,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A2 RS MM": {
+			"mass":3.14,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A2 RS A0": {
+			"mass":4.71,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A2 RS A1": {
+			"mass":6.28,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A2 RS A2": {
+			"mass":12.56,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A2 VE BB": {
+			"mass":2.25,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A2 VE MM": {
+			"mass":4.5,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A2 VE A0": {
+			"mass":6.75,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A2 VE A1": {
+			"mass":9,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A2 VE A2": {
+			"mass":18,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A3 CA BB": {
+			"mass":1.95,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A3 CA MM": {
+			"mass":3.9,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A3 CA A0": {
+			"mass":5.85,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A3 CA A1": {
+			"mass":7.8,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A3 CA A2": {
+			"mass":15.6,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A3 RS BB": {
+			"mass":2.2,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A3 RS MM": {
+			"mass":4.41,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A3 RS A0": {
+			"mass":6.6,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A3 RS A1": {
+			"mass":8.82,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A3 RS A2": {
+			"mass":17.64,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A3 VE BB": {
+			"mass":1.5,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A3 VE MM": {
+			"mass":3.02,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A3 VE A0": {
+			"mass":4.52,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A3 VE A1": {
+			"mass":6.04,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A3 VE A2": {
+			"mass":12.08,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A4 CA BB": {
+			"mass":1.75,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A4 CA MM": {
+			"mass":3.5,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A4 CA A0": {
+			"mass":5.25,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A4 CA A1": {
+			"mass":7,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A4 CA A2": {
+			"mass":14,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A4 RS BB": {
+			"mass":1.85,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A4 RS MM": {
+			"mass":3.7,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A4 RS A0": {
+			"mass":5.55,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A4 RS A1": {
+			"mass":7.4,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A4 RS A2": {
+			"mass":12.8,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A4 VE BB": {
+			"mass":1.55,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A4 VE MM": {
+			"mass":3.1,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A4 VE A0": {
+			"mass":4.65,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A4 VE A1": {
+			"mass":6.2,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"A4 VE A2": {
+			"mass":12.4,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M1 CA BB": {
+			"mass":2.4,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M1 CA MM": {
+			"mass":4.8,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M1 CA A0": {
+			"mass":7.2,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M1 CA A1": {
+			"mass":9.6,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M1 CA A2": {
+			"mass":19.2,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M1 RS BB": {
+			"mass":3.15,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M1 RS MM": {
+			"mass":6.33,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M1 RS A0": {
+			"mass":9.5,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M1 RS A1": {
+			"mass":12.66,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M1 RS A2": {
+			"mass":25.3,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M1 VE BB": {
+			"mass":4.3,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M1 VE MM": {
+			"mass":8.7,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M1 VE A0": {
+			"mass":13,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M1 VE A1": {
+			"mass":17.4,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M1 VE A2": {
+			"mass":35,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M2 CA BB": {
+			"mass":2.3,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M2 CA MM": {
+			"mass":4.6,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M2 CA A0": {
+			"mass":6.9,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M2 CA A1": {
+			"mass":9.3,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M2 CA A2": {
+			"mass":18.6,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M2 RS BB": {
+			"mass":2.4,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M2 RS MM": {
+			"mass":4.7,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M2 RS A0": {
+			"mass":7,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M2 RS A1": {
+			"mass":9.4,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M2 RS A2": {
+			"mass":18.8,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M2 VE BB": {
+			"mass":3.4,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M2 VE MM": {
+			"mass":6.75,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M2 VE A0": {
+			"mass":10,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M2 VE A1": {
+			"mass":13.5,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M2 VE A2": {
+			"mass":27,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M3 CA BB": {
+			"mass":3,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M3 CA MM": {
+			"mass":5.9,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M3 CA A0": {
+			"mass":8.7,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M3 CA A1": {
+			"mass":11.7,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M3 CA A2": {
+			"mass":23.5,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M3 RS BB": {
+			"mass":3.3,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M3 RS MM": {
+			"mass":6.6,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M3 RS A0": {
+			"mass":9.9,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M3 RS A1": {
+			"mass":13.2,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M3 RS A2": {
+			"mass":26.4,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M3 VE BB": {
+			"mass":2.25,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M3 VE MM": {
+			"mass":4.6,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M3 VE A0": {
+			"mass":6.75,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M3 VE A1": {
+			"mass":9.06,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M3 VE A2": {
+			"mass":18.12,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M4 CA BB": {
+			"mass":2.6,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M4 CA MM": {
+			"mass":5.25,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M4 CA A0": {
+			"mass":8,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M4 CA A1": {
+			"mass":10.3,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M4 CA A2": {
+			"mass":21,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M4 RS BB": {
+			"mass":2.75,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M4 RS MM": {
+			"mass":5.5,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M4 RS A0": {
+			"mass":8.25,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M4 RS A1": {
+			"mass":11.1,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M4 RS A2": {
+			"mass":19.2,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M4 VE BB": {
+			"mass":2.2,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M4 VE MM": {
+			"mass":4.6,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M4 VE A0": {
+			"mass":7,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M4 VE A1": {
+			"mass":9.3,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"M4 VE A2": {
+			"mass":18.6,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"nothing": {
+			"mass":0,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"22 Giugno 2023"}
+		}
+	}
+}

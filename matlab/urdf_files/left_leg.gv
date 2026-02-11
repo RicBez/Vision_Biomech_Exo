@@ -1,0 +1,32 @@
+digraph G {
+node [shape=box];
+"world" [label="world"];
+"LeftAnkle" [label="LeftAnkle"];
+"LeftAnkle_2" [label="LeftAnkle_2"];
+"LeftAnkle_1" [label="LeftAnkle_1"];
+"LeftKnee" [label="LeftKnee"];
+"LeftKnee_2" [label="LeftKnee_2"];
+"LeftKnee_1" [label="LeftKnee_1"];
+"LeftHip" [label="LeftHip"];
+"LeftHip_2" [label="LeftHip_2"];
+"LeftHip_1" [label="LeftHip_1"];
+node [shape=ellipse, color=blue, fontcolor=blue];
+"world" -> "joint0" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"joint0" -> "LeftAnkle"
+"LeftAnkle" -> "LeftAnkle_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftAnkle_J" -> "LeftAnkle_2"
+"LeftAnkle_2" -> "LeftAnkle_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftAnkle_2_J" -> "LeftAnkle_1"
+"LeftAnkle_1" -> "LeftAnkle_1_J" [label="xyz: -0 0.386 -0.001 \nrpy: 0 -0 0"]
+"LeftAnkle_1_J" -> "LeftKnee"
+"LeftKnee" -> "LeftKnee_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftKnee_J" -> "LeftKnee_2"
+"LeftKnee_2" -> "LeftKnee_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftKnee_2_J" -> "LeftKnee_1"
+"LeftKnee_1" -> "LeftKnee_1_J" [label="xyz: -0 0.515 -0 \nrpy: 0 -0 0"]
+"LeftKnee_1_J" -> "LeftHip"
+"LeftHip" -> "LeftHip_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftHip_J" -> "LeftHip_2"
+"LeftHip_2" -> "LeftHip_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftHip_2_J" -> "LeftHip_1"
+}

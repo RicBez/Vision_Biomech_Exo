@@ -1,0 +1,10 @@
+rik10@rik-msi:~/inail_vision_biomech/docker$ ./build.sh 
+rik10@rik-msi:~/inail_vision_biomech/docker$ ./build.sh 
+
+rik10@rik-msi:~/inail_vision_biomech/docker$ ./run.sh 
+
+biomech@rik-msi:~/catkin_ws/src/inail_vision_biomech/scripts$ python3 test_complete.py 
+
+
+
+

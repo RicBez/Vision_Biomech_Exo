@@ -1,0 +1,52 @@
+{
+	"item": {
+		"036000291452": {
+			"mass":2,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"24 Marzo 2023"}
+		},
+		"NOTHING": {
+			"mass":0,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Riccardo Bezzini", "date":"22 Giugno 2023"}
+		}
+	}
+}

@@ -1,0 +1,220 @@
+{
+	"item": {
+		"santanna": {
+			"mass":2,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Luca Crosato", "date":"4 june 2019"}
+		},
+		"tupperware": {
+			"mass":2,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Luca Crosato", "date":"4 june 2019"}
+		},
+		"peroni can": {
+			"mass":3,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Luca Crosato", "date":"4 june 2019"}
+		},
+		"detergent": {
+			"mass":4,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Luca Crosato", "date":"4 june 2019"}
+		},
+		"cam box": {
+			"mass":5,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Luca Crosato", "date":"4 june 2019"}
+		},
+		"bicchieri rossi": {
+			"mass":6,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Luca Crosato", "date":"4 june 2019"}
+		},
+		"fanta": {
+			"mass":7,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Luca Crosato", "date":"4 june 2019"}
+		},
+		"orzo": {
+			"mass":8,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Luca Crosato", "date":"4 june 2019"}
+		},
+		"kaffé": {
+			"mass":9,
+			"cog":{"x":0, "y":0, "z":0},
+			"barycentric_inertia_tensor":{"ixx":1,"ixy":0,"ixz":0,"iyy":1,"iyz":0,"izz":0},
+			"left_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"right_grips":[	{
+								"Rotation": [[0,0,0],[0,0,0],[0,0,0]],
+								"Vector": [0,0,0]
+							},
+							{
+								"Rotation": [[1,0,0],[0,1,0],[0,0,1]],
+								"Vector": [0,0,0]
+							}
+						],
+			"metadata":{"created_by":"Luca Crosato", "date":"4 june 2019"}
+		}
+	}
+}

@@ -1,0 +1,405 @@
+#!/usr/bin/env python3
+import rospy
+import json
+import rospkg
+import os
+import glob
+import cv2
+import numpy as np
+import pydarknet
+from std_msgs.msg import String
+from inail_human_biomech.msg import carriedObjData, carriedObjectsData
+from auxiliary_functions import draw_rectangle
+import argparse
+from shutil import rmtree
+import datetime
+
+## Computes the intersection over union of two boxes
+def compute_IoU(box1, box2):
+    left1 = box1[0] - box1[2]/2
+    top1 = box1[1] - box1[3]/2
+    right1 = box1[0] + box1[2]/2
+    bottom1 = box1[1] + box1[3]/2
+
+    left2 = box2[0] - box2[2]/2
+    top2 = box2[1] - box2[3]/2
+    right2 = box2[0] + box2[2]/2
+    bottom2 = box2[1] + box2[3]/2 
+
+
+    if (left1 < left2):
+        if (right1 <= left2):
+            return 0
+        else:
+            intersection_width = left2 - right1
+    else:
+        if (right2 <= left1):
+            return 0
+        else:
+            intersection_width = left1 - right2
+
+    if (top1 < top2):
+        if (bottom1 < top2):
+            return 0
+        else:
+            intersection_height = top2 - bottom1
+    else:
+        if (bottom2 < top1):
+            return 0
+        else:
+            intersection_height = top1 - bottom2
+    Area1 = box1[2]*box1[3]
+    Area2 = box2[2]*box2[3]
+    Area = intersection_height*intersection_width
+    return Area/(Area1 + Area2 - Area)
+
+## Determines if a hand is holding an object.
+def determine_grip_type(obj, hand, hand_dict):
+    thresh = 0.2
+    if (hand in hand_dict):
+        IoU = compute_IoU(obj[0][1], hand_dict[hand][1])   #obj[2] and hand[2] are two lists containing box information [x,y,w,h]
+        if (IoU > thresh):
+            return 1        # This number will be variable depending on the grasped object, 1 is default identity matrix
+    return 0    # 0 corresponds to a default null matrix, so that the object will apply 0 load to both hands
+
+## Regroups multiple boxes with same class name around the same object
+def clear_outputs(nn_outputs, precision=100):
+    objects = {}
+    for nn_output in nn_outputs:
+        class_name = str(nn_output[0].decode("utf-8"))
+        objects[class_name] = []
+    for nn_output in nn_outputs:
+        class_name = str(nn_output[0].decode("utf-8"))
+        if (len(objects[class_name]) == 0):
+            objects[class_name].append([nn_output[1], nn_output[2]])
+        else:
+            for el in objects[class_name]:
+                if (compute_IoU(nn_output[2], el[1]) > precision): #if close to an object
+                    if (nn_output[1] > el[0]):      # if score > old_score
+                        el = [nn_output[1], nn_output[2]]       #substitute el
+                else:      
+                    objects[class_name].append([nn_output[1], nn_output[2]])
+    return objects
+
+## Avoid multiple hands boxes overlay. This function makes sure that only one or two hands are found in the image
+## It deletes the hands that are further from the person wearing the camera. It avoids that two or more boxes are around a 
+## certain hand. It also recognizes a left and a right hand if two are present in the image. The hand on the left is the left
+## hand, the hand on the right is the right hand.
+def find_hands(objects, precision=100, debug=False):
+    hand_scores_box = []
+    if ("left hand" not in objects) and ("right hand" not in objects):
+        return {}
+    if ("left hand" in objects) and ("right hand" not in objects):
+        if (len(objects["left hand"]) == 1):
+            return {"left hand": objects["left hand"][0]} # There is only one hand in picture and it is left hand, trust Yolo
+        for x in objects["left hand"]:
+            hand_scores_box.append([x, "left hand"])
+    if ("right hand" in objects) and ("left hand" not in objects):
+        if (len(objects["right hand"]) == 1):
+            return {"right hand": objects["right hand"][0]} # There is only one hand in picture and it is a right hand, trust Yolo
+        for x in objects["right hand"]:
+            hand_scores_box.append([x, "right hand"])
+    if ("left hand" in objects) and ("right hand" in objects):
+        for x in objects["left hand"]:
+            hand_scores_box.append([x, "left hand"])
+        for x in objects["right hand"]:
+            hand_scores_box.append([x, "right hand"])
+            
+    # At this point, there are multiple hands in the picture and they can be right or left hands
+    hand_dict = {}      # Group hand boxes referring to same hand, and call it hand0, hand1, ... so that 
+    i = 0
+    for hand_box in hand_scores_box:
+        if (len(hand_dict) == 0):
+            hand_dict["hand%d" % i] = hand_box
+        else:
+            new_hand = True
+            for hand in hand_dict:
+                if (compute_IoU(hand_box[0][1], hand_dict[hand][0][1]) > precision):
+                    new_hand = False
+                    if (hand_box[0][0] > hand_dict[hand][0][0]):
+                        hand_dict[hand] = hand_box
+            if (new_hand):
+                i = i + 1
+                hand_dict["hand%d" % i] = hand_box
+
+    if (len(hand_dict) >= 3):
+        aux = {"hand0": hand_dict["hand0"], "hand1": hand_dict["hand1"]}
+        area0 = hand_dict["hand0"][0][1][2]*hand_dict["hand0"][0][1][3]
+        area1 = hand_dict["hand1"][0][1][2]*hand_dict["hand1"][0][1][3]
+        max_area = max(area0, area1)
+        min_area = min(area0, area1)
+
+        if (area0 > area1):
+            aux = {"hand0": hand_dict["hand0"], "hand1": hand_dict["hand1"]}
+        else:
+            aux = {"hand0": hand_dict["hand1"], "hand1": hand_dict["hand0"]}
+
+        for hand in hand_dict:
+            area = hand_dict[hand][0][1][2]*hand_dict[hand][0][1][3]
+            if (area > max_area):
+                aux["hand1"] = aux["hand0"]
+                aux["hand0"] = hand_dict[hand]
+            elif (area > min_area):
+                aux["hand1"] = hand_dict[hand]
+        hand_dict = aux
+    
+    if (len(hand_dict) == 2):
+        if (hand_dict["hand0"][0][1][0] > hand_dict["hand1"][0][1][0]):
+            dictionary = {"right hand": hand_dict["hand0"][0], 
+                     "left hand": hand_dict["hand1"][0]}
+        else:
+            dictionary = {"right hand": hand_dict["hand1"][0], 
+                     "left hand": hand_dict["hand0"][0]}
+        return dictionary
+    elif(len(hand_dict) == 1):
+        dictionary = {hand_dict["hand0"][1]: hand_dict["hand0"][0]}
+        return {hand_dict["hand0"][1]: hand_dict["hand0"][0]}
+    else:
+        return {}
+
+## Given a frame name, returns a list of [day, month, year, hour, minute, seconds, milliseconds]
+def get_time_from_name(frame_name):
+    # The order is the following: aux number, day, month, year, hour, minute, seconds, milliseconds
+    if frame_name.find(".jpg") != -1:
+        frame_name = frame_name[:frame_name.find(".jpg")]
+    aux = frame_name.split('_')
+    aux[:] = [int(el) for el in aux]
+    return aux
+
+## The actual neural network function that performs image detection
+def analyze_image(online, cam_id, iou_thresh, thresh, resx, resy, show_score, source_folder, debug, datapath, cfgpath, weightpath, mass_dictionary, fps, delay):
+    rospack = rospkg.RosPack()
+    path_to_mass_dictionary = rospack.get_path('inail_human_biomech') + "/matlab/" + mass_dictionary
+
+    with open(path_to_mass_dictionary) as mass_json:
+        mass_data = json.load(mass_json)
+
+    try:
+      darknet_path = os.environ["DARKNET_HOME"]
+    except:
+      print("failed to retrieve darknet path, check $DARKNET_HOME environment variable")
+    datacfg = darknet_path + "/" + datapath
+    cfgfile = darknet_path + "/" + cfgpath
+    weightfile = darknet_path + "/"+ weightpath
+
+    if not os.path.isfile(datacfg):
+        raise Exception("yolo error: data file not found")
+        quit()
+    if not os.path.isfile(cfgfile):
+        raise Exception("yolo error: cfg file not found")
+        quit()
+    if not os.path.isfile(weightfile):
+        raise Exception("yolo error: weightfile file not found")
+        quit()
+
+    # Initialize neural network
+    hier_thresh = 0.5   # has no effect at all 
+    net = pydarknet.Detector(bytes(cfgfile, encoding="utf-8"), 
+                            bytes(weightfile, encoding="utf-8"), 
+                            0,
+                            bytes(datacfg, encoding="utf-8"))
+    
+    
+    rospy.init_node('neural_network_node', anonymous=True, disable_signals=True)
+    rate = rospy.Rate(100) # 10hz
+
+    if online:
+        pub = rospy.Publisher('carried_object', carriedObjectsData, queue_size=10)
+        cap = cv2.VideoCapture(cam_id)
+        cap.set(cv2.CAP_PROP_FPS, fps)  
+        cap.set(cv2.CAP_PROP_FRAME_WIDTH, resx)
+        cap.set(cv2.CAP_PROP_FRAME_HEIGHT, resy)
+        while not rospy.is_shutdown():
+            ret, frame = cap.read()
+
+            img2 = pydarknet.Image(frame)
+            nn_outputs = net.detect(img2, thresh, hier_thresh)
+
+            # these are two dictionaries
+            # the first with classnames associated with score and bb info
+            # the second has simply 0, 1, or 2 key (left hand, right hand or {} with the score of that detection)
+            objects = clear_outputs(nn_outputs, iou_thresh) #avoid multiple boxes reffering to the same object. 
+            hand_dict = find_hands(objects, iou_thresh)
+            
+            # bounding boxes are printed on the picture
+            for el in objects:
+                if (el != "left hand") and (el != "right hand"):
+                    for tmp in objects[el]:
+                        draw_rectangle(frame, el, tmp[0], tmp[1], show_score)
+            for el in hand_dict:
+                draw_rectangle(frame, el, hand_dict[el][0], hand_dict[el][1], show_score)
+         
+            cv2.imshow('frame',frame)   
+
+            # build a message in the form
+            # Header header
+            # carriedObjData[] objects, where carriedObjData is string name , uint16 left_hand_grip , uint16 right_hand_grip , time message_time
+            msg = carriedObjectsData()
+            for item in objects:
+                if (item != "left hand" and item != "right hand"):
+                    left_grip_type = determine_grip_type(objects[item], "left hand", hand_dict)
+                    right_grip_type = determine_grip_type(objects[item],"right hand", hand_dict)
+                    obj_msg = carriedObjData(name=item, left_hand_grip=left_grip_type, right_hand_grip=right_grip_type, message_time=rospy.get_rostime())
+                    msg.objects.append(obj_msg)
+            pub.publish(msg)    
+            
+            rate.sleep()
+            if cv2.waitKey(1) & 0xFF == ord('q'):
+                break
+        cap.release()
+    else:
+        results_folder = source_folder + "../results/"
+        if os.path.isdir(results_folder):
+            rmtree(results_folder)
+        os.mkdir(results_folder)
+        print("Created directory: %s" % (results_folder))
+        grasp_file_name = results_folder + "grasps.json"
+        predictions_file_name = results_folder + "predictions.json"     
+
+        predict_fp = open(predictions_file_name, 'w+')
+        grasp_fp = open(grasp_file_name, 'w+')
+
+        count = 1
+        frames = glob.glob(source_folder + "*.jpg")
+        frames.sort()
+        for frame in frames:
+            print("Analyzing frame %s,   %d of %d" % (frame, count, len(glob.glob(source_folder + "*.jpg"))))
+            frame_name = frame.replace(source_folder, '')
+            img = cv2.imread(frame)
+            output_img = img
+            img2 = pydarknet.Image(img)
+            nn_outputs = net.detect(img2, thresh, hier_thresh)
+
+            # these are two dictionaries
+            # the first with classnames associated with score and bb info
+            # the second has simply 0, 1, or 2 key (left hand, right hand or {} with the score of that detection)
+            objects = clear_outputs(nn_outputs, iou_thresh) #avoid multiple boxes reffering to the same object. 
+            hand_dict = find_hands(objects, iou_thresh)
+
+            # bounding boxes are printed on the picture
+            for el in objects:
+                if (el != "left hand") and (el != "right hand"):
+                    for tmp in objects[el]:
+                        draw_rectangle(output_img, el, tmp[0], tmp[1], show_score)
+            for el in hand_dict:
+                draw_rectangle(output_img, el, hand_dict[el][0], hand_dict[el][1], show_score)
+
+            num, day, month, year, hour, minute, seconds, milliseconds = get_time_from_name(frame_name)
+            frame_time = datetime.datetime(year, month, day, hour, minute, seconds, milliseconds*1000)
+            ft_nodelay = frame_time - delay
+
+            time_dict = {'day': ft_nodelay.day, 'month': ft_nodelay.month, 'year': ft_nodelay.year, 
+                                'hour': ft_nodelay.hour, 'minute': ft_nodelay.minute, 'seconds':ft_nodelay.second, 'milliseconds': int(ft_nodelay.microsecond/1000)}
+
+            ## -------------------------------------------------------------------------
+            
+            grasp_dict = {"frame name": frame_name}
+            grasp_dict["detected objects"] =  []
+
+            for item in objects:
+                if (item != "left hand" and item != "right hand"):
+                    left_grip_type = determine_grip_type(objects[item], "left hand", hand_dict)
+                    right_grip_type = determine_grip_type(objects[item],"right hand", hand_dict)
+                    grasp_dict["detected objects"].append({"name": item, "left grip": left_grip_type, "right grip": right_grip_type})
+            
+            grasp_dict['time'] = time_dict
+
+            mega_dictionary = {"frame name": frame_name, **objects, **hand_dict, 'time': time_dict}
+
+            grasp_json_string = json.dumps(grasp_dict) + "\n"
+            predictions_json_string = json.dumps(mega_dictionary) + "\n"
+
+            predict_fp.write(predictions_json_string)
+            grasp_fp.write(grasp_json_string)
+
+            # --------------------------------------------------------------------------
+
+            cv2.imwrite(results_folder + frame_name, output_img)
+            count += 1   
+        
+        if debug:
+            print("Finished analyzing frames in folder, freeing json files pointers")
+
+        predict_fp.close()
+        grasp_fp.close()
+
+        if debug:
+            print("Freed.")
+
+    cv2.destroyAllWindows()
+    print("Finished!")   
+            
+
+## A helpful function for parsing strings into bool
+def str2bool(v):
+    if isinstance(v, bool):
+       return v
+    if v.lower() in ('yes', 'true', 't', 'y', '1'):
+        return True
+    elif v.lower() in ('no', 'false', 'f', 'n', '0'):
+        return False
+    else:
+        raise argparse.ArgumentTypeError('Boolean value expected.')
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description = "This python node requires that roscore \
+                                is already running if invoked with rosrun. This node can both perform\
+                                online and offline object detection. When running online the video stream coming\
+                                from the camera specified with flag --cam_id is analyzed, bounding boxes are drawn\
+                                around the detected objects. The bounding boxes of the objects and the hands are then analyzed\
+                                and the type of grasp for each object is determined and published in a ros topic called 'carried_object'.\
+                                If invoked with flag online set to false, the node will\
+                                analyze all the images in folder specified with source folder and will store the\
+                                detection and grasp results in two separate json files.")
+    parser.add_argument("datafile", help = "yolo .data file, relative to enviroment variable $DARKNET_PATH", nargs='?',
+                        default="inail_retraining2/inail.data")
+    parser.add_argument("cfgfile", help="yolo cfg file, relative to enviroment variable $DARKNET_PATH", nargs='?',
+                        default="inail_retraining2/inail-detect.cfg")
+    parser.add_argument("weightfile", help="tiny yolo weightfile, relative to enviroment variable $DARKNET_PATH", nargs='?',
+                        default="inail_retraining2/backup1/inail-tiny-yolo_2000.weights")
+    parser.add_argument("--online", help="online: process video coming from live webcam, offline: process a file",
+                        default=True, type=str2bool)
+    parser.add_argument("--cam_id", help="This cam_id (chosen by the user) is for identifying a group of cameras in a setup.", 
+                        default=0, type=int)
+    parser.add_argument("--iou_thr", help="Intersecton over union threshold to recognize boxes referring to the same object.", 
+                        default=0.6, type=float)
+    parser.add_argument("--fps", help="Camera fps for online mode.", 
+                        default=20.0, type=float)
+    parser.add_argument("--yolo_thr", help="Yolo score threshold for determining valid bounding boxes.", default=0.5, type=float)
+    parser.add_argument("--resx", help="Camera x resolution.", default=800, type=int)
+    parser.add_argument("--resy", help="Camera y resolution.", default=600, type=int)
+    parser.add_argument("--show_score", help="Show box scores.", default=False, type=str2bool)
+    parser.add_argument("--source_folder", help="Path to a folder containing frames to be analyzed. The analyzed data will be stored\
+                        in a subfolder called results.", default=None, type=str)
+    parser.add_argument("--debug", help="Run the node in debug mode.", default=False, type=str2bool)
+    parser.add_argument("--mass_dictionary", help="Name of json file in folder inail_human_biomech/src/ folder that specifies\
+                        mass properties of each class.", default="mass_dictionary.json")
+    parser.add_argument("cam_delay", help="Camera delay in milliseconds, can be measured with cam_delay.py script", 
+                        default=125, type=int)
+    args = parser.parse_args()
+
+    if (args.online) and (args.source_folder is not None):
+        raise Exception("Do not specify a source folder when running in online mode.")
+        quit()
+    elif (not args.online) and (args.source_folder is None):
+        raise Exception("Please specify a source folder path")
+        quit()
+
+    if (args.source_folder is not None) and (not os.path.isdir(args.source_folder)):
+        raise Exception("Video not found: %s" %args.source_folder)
+        quit()
+
+    if (args.source_folder is not None) and (args.source_folder[-1:] != '/'):
+        args.source_folder += '/'
+
+    print()
+    print("Inserted camera delay: %d ms" % args.cam_delay)
+    delay = datetime.timedelta(0,0, args.cam_delay*1e03)
+
+    try:
+        analyze_image(args.online, args.cam_id, args.iou_thr, 
+                    args.yolo_thr, args.resx, args.resy, 
+                    args.show_score, args.source_folder, args.debug,
+                    args.datafile, args.cfgfile, args.weightfile, args.mass_dictionary, args.fps, delay) # the while is here
+    except rospy.ROSInterruptException:
+        pass

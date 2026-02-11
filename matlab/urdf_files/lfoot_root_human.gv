@@ -1,0 +1,206 @@
+digraph G {
+node [shape=box];
+"world" [label="world"];
+"LeftAnkle" [label="LeftAnkle"];
+"LeftAnkle_2" [label="LeftAnkle_2"];
+"LeftAnkle_1" [label="LeftAnkle_1"];
+"LeftKnee" [label="LeftKnee"];
+"LeftKnee_2" [label="LeftKnee_2"];
+"LeftKnee_1" [label="LeftKnee_1"];
+"LeftHip" [label="LeftHip"];
+"LeftHip_2" [label="LeftHip_2"];
+"LeftHip_1" [label="LeftHip_1"];
+"Hips" [label="Hips"];
+"Chest_1" [label="Chest_1"];
+"Chest_2" [label="Chest_2"];
+"Chest" [label="Chest"];
+"Chest2_1" [label="Chest2_1"];
+"Chest2_2" [label="Chest2_2"];
+"Chest2" [label="Chest2"];
+"Chest3_1" [label="Chest3_1"];
+"Chest3_2" [label="Chest3_2"];
+"Chest3" [label="Chest3"];
+"Chest4_1" [label="Chest4_1"];
+"Chest4_2" [label="Chest4_2"];
+"Chest4" [label="Chest4"];
+"LeftCollar_1" [label="LeftCollar_1"];
+"LeftCollar_2" [label="LeftCollar_2"];
+"LeftCollar" [label="LeftCollar"];
+"LeftShoulder_1" [label="LeftShoulder_1"];
+"LeftShoulder_2" [label="LeftShoulder_2"];
+"LeftShoulder" [label="LeftShoulder"];
+"LeftElbow_1" [label="LeftElbow_1"];
+"LeftElbow_2" [label="LeftElbow_2"];
+"LeftElbow" [label="LeftElbow"];
+"LeftWrist_1" [label="LeftWrist_1"];
+"LeftWrist_2" [label="LeftWrist_2"];
+"LeftWrist" [label="LeftWrist"];
+"Neck_1" [label="Neck_1"];
+"Neck_2" [label="Neck_2"];
+"Neck" [label="Neck"];
+"Head_1" [label="Head_1"];
+"Head_2" [label="Head_2"];
+"Head" [label="Head"];
+"RightCollar_1" [label="RightCollar_1"];
+"RightCollar_2" [label="RightCollar_2"];
+"RightCollar" [label="RightCollar"];
+"RightShoulder_1" [label="RightShoulder_1"];
+"RightShoulder_2" [label="RightShoulder_2"];
+"RightShoulder" [label="RightShoulder"];
+"RightElbow_1" [label="RightElbow_1"];
+"RightElbow_2" [label="RightElbow_2"];
+"RightElbow" [label="RightElbow"];
+"RightWrist_1" [label="RightWrist_1"];
+"RightWrist_2" [label="RightWrist_2"];
+"RightWrist" [label="RightWrist"];
+"RightHip_1" [label="RightHip_1"];
+"RightHip_2" [label="RightHip_2"];
+"RightHip" [label="RightHip"];
+"RightKnee_1" [label="RightKnee_1"];
+"RightKnee_2" [label="RightKnee_2"];
+"RightKnee" [label="RightKnee"];
+"RightAnkle_1" [label="RightAnkle_1"];
+"RightAnkle_2" [label="RightAnkle_2"];
+"RightAnkle" [label="RightAnkle"];
+"RightToe_1" [label="RightToe_1"];
+"RightToe_2" [label="RightToe_2"];
+"RightToe" [label="RightToe"];
+"LeftToe_1" [label="LeftToe_1"];
+"LeftToe_2" [label="LeftToe_2"];
+"LeftToe" [label="LeftToe"];
+node [shape=ellipse, color=blue, fontcolor=blue];
+"world" -> "joint0" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"joint0" -> "LeftAnkle"
+"LeftAnkle" -> "LeftAnkle_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftAnkle_J" -> "LeftAnkle_2"
+"LeftAnkle_2" -> "LeftAnkle_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftAnkle_2_J" -> "LeftAnkle_1"
+"LeftAnkle_1" -> "LeftAnkle_1_J" [label="xyz: -0 0.386 -0.001 \nrpy: 0 -0 0"]
+"LeftAnkle_1_J" -> "LeftKnee"
+"LeftKnee" -> "LeftKnee_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftKnee_J" -> "LeftKnee_2"
+"LeftKnee_2" -> "LeftKnee_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftKnee_2_J" -> "LeftKnee_1"
+"LeftKnee_1" -> "LeftKnee_1_J" [label="xyz: -0 0.515 -0 \nrpy: 0 -0 0"]
+"LeftKnee_1_J" -> "LeftHip"
+"LeftHip" -> "LeftHip_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftHip_J" -> "LeftHip_2"
+"LeftHip_2" -> "LeftHip_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftHip_2_J" -> "LeftHip_1"
+"LeftHip_1" -> "LeftHip_1_J" [label="xyz: -0.104 -0.003 0 \nrpy: 0 -0 0"]
+"LeftHip_1_J" -> "Hips"
+"Hips" -> "Chest_1_J" [label="xyz: 0 0.12 -0.013 \nrpy: 0 -0 0"]
+"Chest_1_J" -> "Chest_1"
+"Chest_1" -> "Chest_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"Chest_2_J" -> "Chest_2"
+"Chest_2" -> "Chest_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"Chest_J" -> "Chest"
+"Chest" -> "Chest2_1_J" [label="xyz: 0 0.086 0 \nrpy: 0 -0 0"]
+"Chest2_1_J" -> "Chest2_1"
+"Chest2_1" -> "Chest2_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"Chest2_2_J" -> "Chest2_2"
+"Chest2_2" -> "Chest2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"Chest2_J" -> "Chest2"
+"Chest2" -> "Chest3_1_J" [label="xyz: 0 0.079 -0.001 \nrpy: 0 -0 0"]
+"Chest3_1_J" -> "Chest3_1"
+"Chest3_1" -> "Chest3_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"Chest3_2_J" -> "Chest3_2"
+"Chest3_2" -> "Chest3_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"Chest3_J" -> "Chest3"
+"Chest3" -> "Chest4_1_J" [label="xyz: 0 0.079 -0.001 \nrpy: 0 -0 0"]
+"Chest4_1_J" -> "Chest4_1"
+"Chest4_1" -> "Chest4_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"Chest4_2_J" -> "Chest4_2"
+"Chest4_2" -> "Chest4_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"Chest4_J" -> "Chest4"
+"Chest4" -> "LeftCollar_1_J" [label="xyz: 0.032 0.065 0 \nrpy: 0 -0 0"]
+"LeftCollar_1_J" -> "LeftCollar_1"
+"LeftCollar_1" -> "LeftCollar_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftCollar_2_J" -> "LeftCollar_2"
+"LeftCollar_2" -> "LeftCollar_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftCollar_J" -> "LeftCollar"
+"LeftCollar" -> "LeftShoulder_1_J" [label="xyz: 0.167 0 0 \nrpy: 0 -0 0"]
+"LeftShoulder_1_J" -> "LeftShoulder_1"
+"LeftShoulder_1" -> "LeftShoulder_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftShoulder_2_J" -> "LeftShoulder_2"
+"LeftShoulder_2" -> "LeftShoulder_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftShoulder_J" -> "LeftShoulder"
+"LeftShoulder" -> "LeftElbow_1_J" [label="xyz: 0.282 0 0 \nrpy: 0 -0 0"]
+"LeftElbow_1_J" -> "LeftElbow_1"
+"LeftElbow_1" -> "LeftElbow_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftElbow_2_J" -> "LeftElbow_2"
+"LeftElbow_2" -> "LeftElbow_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftElbow_J" -> "LeftElbow"
+"LeftElbow" -> "LeftWrist_1_J" [label="xyz: 0.234 0 0 \nrpy: 0 -0 0"]
+"LeftWrist_1_J" -> "LeftWrist_1"
+"LeftWrist_1" -> "LeftWrist_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftWrist_2_J" -> "LeftWrist_2"
+"LeftWrist_2" -> "LeftWrist_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftWrist_J" -> "LeftWrist"
+"Chest4" -> "Neck_1_J" [label="xyz: 0 0.115 0 \nrpy: 0 -0 0"]
+"Neck_1_J" -> "Neck_1"
+"Neck_1" -> "Neck_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"Neck_2_J" -> "Neck_2"
+"Neck_2" -> "Neck_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"Neck_J" -> "Neck"
+"Neck" -> "Head_1_J" [label="xyz: 0 0.095 0.001 \nrpy: 0 -0 0"]
+"Head_1_J" -> "Head_1"
+"Head_1" -> "Head_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"Head_2_J" -> "Head_2"
+"Head_2" -> "Head_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"Head_J" -> "Head"
+"Chest4" -> "RightCollar_1_J" [label="xyz: -0.032 0.065 0 \nrpy: 0 -0 0"]
+"RightCollar_1_J" -> "RightCollar_1"
+"RightCollar_1" -> "RightCollar_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"RightCollar_2_J" -> "RightCollar_2"
+"RightCollar_2" -> "RightCollar_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"RightCollar_J" -> "RightCollar"
+"RightCollar" -> "RightShoulder_1_J" [label="xyz: -0.167 0 0 \nrpy: 0 -0 0"]
+"RightShoulder_1_J" -> "RightShoulder_1"
+"RightShoulder_1" -> "RightShoulder_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"RightShoulder_2_J" -> "RightShoulder_2"
+"RightShoulder_2" -> "RightShoulder_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"RightShoulder_J" -> "RightShoulder"
+"RightShoulder" -> "RightElbow_1_J" [label="xyz: -0.282 0 0 \nrpy: 0 -0 0"]
+"RightElbow_1_J" -> "RightElbow_1"
+"RightElbow_1" -> "RightElbow_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"RightElbow_2_J" -> "RightElbow_2"
+"RightElbow_2" -> "RightElbow_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"RightElbow_J" -> "RightElbow"
+"RightElbow" -> "RightWrist_1_J" [label="xyz: -0.234 0 0 \nrpy: 0 -0 0"]
+"RightWrist_1_J" -> "RightWrist_1"
+"RightWrist_1" -> "RightWrist_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"RightWrist_2_J" -> "RightWrist_2"
+"RightWrist_2" -> "RightWrist_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"RightWrist_J" -> "RightWrist"
+"Hips" -> "RightHip_1_J" [label="xyz: -0.104 0.003 -0 \nrpy: 0 -0 0"]
+"RightHip_1_J" -> "RightHip_1"
+"RightHip_1" -> "RightHip_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"RightHip_2_J" -> "RightHip_2"
+"RightHip_2" -> "RightHip_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"RightHip_J" -> "RightHip"
+"RightHip" -> "RightKnee_1_J" [label="xyz: 0 -0.515 0 \nrpy: 0 -0 0"]
+"RightKnee_1_J" -> "RightKnee_1"
+"RightKnee_1" -> "RightKnee_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"RightKnee_2_J" -> "RightKnee_2"
+"RightKnee_2" -> "RightKnee_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"RightKnee_J" -> "RightKnee"
+"RightKnee" -> "RightAnkle_1_J" [label="xyz: 0 -0.386 0.001 \nrpy: 0 -0 0"]
+"RightAnkle_1_J" -> "RightAnkle_1"
+"RightAnkle_1" -> "RightAnkle_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"RightAnkle_2_J" -> "RightAnkle_2"
+"RightAnkle_2" -> "RightAnkle_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"RightAnkle_J" -> "RightAnkle"
+"RightAnkle" -> "RightToe_1_J" [label="xyz: 0 -0.096 0.193 \nrpy: 0 -0 0"]
+"RightToe_1_J" -> "RightToe_1"
+"RightToe_1" -> "RightToe_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"RightToe_2_J" -> "RightToe_2"
+"RightToe_2" -> "RightToe_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"RightToe_J" -> "RightToe"
+"LeftAnkle" -> "LeftToe_1_J" [label="xyz: 0 -0.096 0.193 \nrpy: 0 -0 0"]
+"LeftToe_1_J" -> "LeftToe_1"
+"LeftToe_1" -> "LeftToe_2_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftToe_2_J" -> "LeftToe_2"
+"LeftToe_2" -> "LeftToe_J" [label="xyz: 0 0 0 \nrpy: 0 -0 0"]
+"LeftToe_J" -> "LeftToe"
+}
